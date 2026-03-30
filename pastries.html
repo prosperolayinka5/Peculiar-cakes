@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastries | Perfect Cakes</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <div class="brand-main">
+                    <span class="brand-font">Perfect</span><span class="brand-part">Cakes</span>
+                </div>
+                <span class="motto">...Peculiar Taste.....</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cakes.html">Cakes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="pastries.html">Pastries</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="bi bi-cart3"></i> Cart
+                            <span id="cartCount" class="badge badge-custom rounded-pill" style="display: none;">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="py-5 mt-5" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1555507036-ab794f27d2e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') center/cover; color: white;">
+        <div class="container">
+            <div class="text-center">
+                <h1 class="display-4 fw-bold">Our Pastries</h1>
+                <p class="lead">Freshly baked pastries perfect for any time of day</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pastries Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>Flaky, Buttery & Delicious</h2>
+                <p class="lead">All our pastries are made fresh daily using the finest ingredients</p>
+            </div>
+            
+            <div class="row">
+                <!-- Meat Pie -->
+                <div class="col-md-4 col-lg-3 mb-4">
+                    <div class="product-card">
+                        <img src="assets/images/pastries/meatpie.jpg" class="card-img-top" alt="Meat Pie">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Meat Pie</h5>
+                            <p class="card-text small">Flaky pastry filled with seasoned minced meat and vegetables</p>
+                            <p class="price-tag">₦3,500</p>
+                            <button class="btn btn-primary" onclick="openOrderModal(4, 'pastry')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sausage Rolls -->
+                <div class="col-md-4 col-lg-3 mb-4">
+                    <div class="product-card">
+                        <img src="assets/images/pastries/sausage.jpg" class="card-img-top" alt="Sausage Rolls">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Sausage Rolls</h5>
+                            <p class="card-text small">Golden puff pastry wrapped around juicy sausage</p>
+                            <p class="price-tag">₦2,750</p>
+                            <button class="btn btn-primary" onclick="openOrderModal(5, 'pastry')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chicken Pie -->
+                <div class="col-md-4 col-lg-3 mb-4">
+                    <div class="product-card">
+                        <img src="assets/images/pastries/chicken pie.jpg" class="card-img-top" alt="Chicken Pie">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Chicken Pie</h5>
+                            <p class="card-text small">Tender chicken pieces in creamy sauce, baked in buttery pastry</p>
+                            <p class="price-tag">₦4,000</p>
+                            <button class="btn btn-primary" onclick="openOrderModal(6, 'pastry')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Fish Rolls -->
+                <div class="col-md-4 col-lg-3 mb-4">
+                    <div class="product-card">
+                        <img src="assets/images/pastries/fishroll.jpg" class="card-img-top" alt="Fish Rolls">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Fish Rolls</h5>
+                            <p class="card-text small">Seasoned fish filling wrapped in light, crispy pastry</p>
+                            <p class="price-tag">₦3,000</p>
+                            <button class="btn btn-primary" onclick="openOrderModal(7, 'pastry')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Samosas -->
+                <div class="col-md-4 col-lg-3 mb-4">
+                    <div class="product-card">
+                        <img src="assets/images/pastries/samosas.jpg" class="card-img-top" alt="Samosas">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Samosas</h5>
+                            <p class="card-text small">Triangular pastry filled with spiced potatoes and peas</p>
+                            <p class="price-tag">₦2,500</p>
+                            <button class="btn btn-primary" onclick="openOrderModal(8, 'pastry')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Scotch Eggs -->
+                <div class="col-md-4 col-lg-3 mb-4">
+                    <div class="product-card">
+                        <img src="assets/images/pastries/scotchegg.jpeg" class="card-img-top" alt="Scotch Eggs">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Scotch Eggs</h5>
+                            <p class="card-text small">Hard-boiled eggs wrapped in sausage meat and breadcrumbs</p>
+                            <p class="price-tag">₦3,250</p>
+                            <button class="btn btn-primary" onclick="openOrderModal(9, 'pastry')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Small Chops -->
+                <div class="col-md-4 col-lg-3 mb-4">
+                    <div class="product-card">
+                        <img src="assets/images/pastries/smallchops.jpeg" class="card-img-top" alt="Small Chops">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Small Chops</h5>
+                            <p class="card-text small">Assorted bite-sized pastries perfect for parties and events</p>
+                            <p class="price-tag">₦2,000</p>
+                            <button class="btn btn-primary" onclick="openOrderModal(10, 'pastry')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bulk Order Note -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="text-center p-4 rounded" style="background-color: var(--secondary);">
+                        <h4 class="mb-3">Planning an Event?</h4>
+                        <p>We offer bulk discounts for events and parties. Contact us directly for large orders.</p>
+                        <a href="https://wa.me/2349162703942?text=Hello%20Perfect%20Cakes!%20I%20would%20like%20to%20inquire%20about%20bulk%20pastry%20orders%20for%20an%20event." class="btn btn-whatsapp" target="_blank">
+                            <i class="bi bi-whatsapp me-2"></i> Inquire About Bulk Orders
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h4 class="mb-4">Perfect Cakes</h4>
+                    <p class="motto">...Peculiar Taste.....</p>
+                    <p>Creating sweet memories since 2019</p>
+                </div>
+                
+                
+                <div class="col-lg-4">
+                    <h4 class="mb-4">Contact Us</h4>
+                    <p><i class="bi bi-geo-alt me-2"></i> Federal University Lokoja</p>
+                    <p><i class="bi bi-telephone me-2"></i> +234 915 939 3943</p>
+                    <p><i class="bi bi-whatsapp me-2"></i>+234 915 939 3943</p>
+                    <p><i class="bi bi-clock me-2"></i> Mon-Sat: 8AM-8PM</p>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="text-center">
+                <p>&copy; 2025 Realtime Tech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div class="modal fade" id="orderModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Order Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img id="modalProductImage" src="" alt="" class="img-fluid rounded">
+                        </div>
+                        <div class="col-md-7">
+                            <h4 id="modalProductName"></h4>
+                            <p>Base Price: ₦<span id="modalProductPrice"></span></p>
+                            
+                            <form id="orderForm">
+                                <input type="hidden" id="productId">
+                                <input type="hidden" id="productType">
+                                <input type="hidden" id="basePrice">
+                                
+                                <div class="mb-3">
+                                    <label for="quantity" class="form-label">Quantity</label>
+                                    <input type="number" class="form-control" id="quantity" min="1" max="100" value="1" onchange="updateModalPrice()">
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="deliveryDate" class="form-label">Date of delivery</label>
+                                    <input type="date" class="form-control" id="deliveryDate" required>
+                                </div>
+                                
+                                <div class="alert alert-info">
+                                    <strong>Total: ₦<span id="modalTotalPrice">0</span></strong>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="addToCartFromModal()">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
